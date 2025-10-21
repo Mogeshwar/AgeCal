@@ -1,0 +1,73 @@
+# ===========================================
+# Android Project .gitignore (Clean version)
+# ===========================================
+
+# Gradle files
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration (machine-specific)
+local.properties
+**/local.properties
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+/.settings/
+out/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Log / Cache / Output files
+*.log
+captures/
+outputs/
+
+# Keystores (for signing)
+*.jks
+*.keystore
+
+# APK / AAB / Generated binaries
+*.apk
+*.aab
+
+# Android Profiling
+*.hprof
+
+# NDK / CMake intermediate files
+.externalNativeBuild/
+.cxx/
+
+# Gradle caches
+gradle-app.setting
+
+# Kotlin specific
+*.kotlin_module
+
+# Misc IDE config
+.vscode/
+*.class
+
+# Misc temporary or backup files
+*.tmp
+*.bak
+*.swp
+*.orig
+
+# Test reports
+test-results/
+reports/
+
+# ===========================================
+# Always include these important files
+# ===========================================
+!.gitignore
+!gradlew
+!gradlew.bat
+!gradle/wrapper/gradle-wrapper.properties
+!README.md
+!LICENSE
